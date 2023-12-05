@@ -1,4 +1,4 @@
-# PRIVACY POLICY
+# APPLICATION PRIVACY POLICY
 This privacy policy governs the use of the software application for mobile devices. We developed this document in order for you to understand how we may collect, use, communicate, disclose and make use of personal information.
 
 ## User Provided Information
