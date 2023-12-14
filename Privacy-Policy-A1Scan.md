@@ -1,5 +1,5 @@
-Published and Updated Date: December 14, 2022
-Effective Date: December 14, 2022
+Published and Updated Date: December 14, 2023
+Effective Date: December 14, 2023
 
 Privacy Policy
 
@@ -12,23 +12,23 @@ This Privacy Policy covers the following topics:：
 
 2. How We Store Your Personal Data
 
-3.How We Share Your Personal Data
+3. How We Share Your Personal Data
 
-4.How We Use Cookies
+4. How We Use Cookies
 
-5.Links to Third-Party Websites, Product, and Services
+5. Links to Third-Party Websites, Product, and Services
 
-6.How We Protect Your Personal Data
+6. How We Protect Your Personal Data
 
-7.How to Access & Control Your Personal Data
+7. How to Access & Control Your Personal Data
 
-8.How We Process Minors' Personal Data
+8. How We Process Minors' Personal Data
 
-9.International Transfers of Your Personal Data
+9. International Transfers of Your Personal Data
 
-10.Updates to This Policy
+10. Updates to This Policy
 
-11.How to Contact Us
+11. How to Contact Us
 
 
 ## 1. How We Collect & Use Your Personal Data
