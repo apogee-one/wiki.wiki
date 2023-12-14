@@ -1,7 +1,7 @@
-Published and Updated Date: December 14, 2023
+Published and Updated Date: December 14, 2023 <br/>
 Effective Date: December 14, 2023
 
-Privacy Policy
+# A1Scan Privacy Policy
 
 A1Scan is a mobile application provided by Apogee1 Inc., which is a company incorporated under the laws of California. (hereinafter referred to as “A1Scan”, “we”, “our” or “us”). We attach great importance to the protection of the personal data and privacy of our users (hereinafter referred to as "you"). Before you use A1Scan, please be sure to read this Privacy Policy carefully and fully understand the terms and conditions. By clicking the "I Agree" button (or any other similar button) below this Privacy Policy, or by using Our Service, you shall be deemed as having fully understood and accepted the terms contained herein. If you do not agree to the terms of this Privacy Policy, you may not use Our Service.
 
