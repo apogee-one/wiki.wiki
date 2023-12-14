@@ -6,31 +6,21 @@ Privacy Policy
 A1Scan is a mobile application provided by Apogee1 Inc., which is a company incorporated under the laws of California. (hereinafter referred to as “A1Scan”, “we”, “our” or “us”). We attach great importance to the protection of the personal data and privacy of our users (hereinafter referred to as "you"). Before you use A1Scan, please be sure to read this Privacy Policy carefully and fully understand the terms and conditions. By clicking the "I Agree" button (or any other similar button) below this Privacy Policy, or by using Our Service, you shall be deemed as having fully understood and accepted the terms contained herein. If you do not agree to the terms of this Privacy Policy, you may not use Our Service.
 
 
-This Privacy Policy covers the following topics:：
+This Privacy Policy covers the following topics:
 
-1. How We Collect & Use Your Personal Data
-
+**[1. How We Collect & Use Your Personal Data](#heading--1)**
 2. How We Store Your Personal Data
-
 3. How We Share Your Personal Data
-
 4. How We Use Cookies
-
 5. Links to Third-Party Websites, Product, and Services
-
 6. How We Protect Your Personal Data
-
 7. How to Access & Control Your Personal Data
-
 8. How We Process Minors' Personal Data
-
 9. International Transfers of Your Personal Data
-
 10. Updates to This Policy
-
 11. How to Contact Us
 
-
+<div id="heading--1"/>
 ## 1. How We Collect & Use Your Personal Data
 
 Personal data means any data that, either on its own or jointly with other data, can be used to identify a natural person. You directly provide us with such data when you use Our Service and we will use your personal data for the following purposes:
